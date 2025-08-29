@@ -105,13 +105,15 @@ main .questions-container #result{
 .timer-display {
     font-size: 1.5em;
     font-weight: bold;
-    color: #333;
+    color: white;
     text-align: center;
     margin-bottom: 20px;
     padding: 10px;
-    border: 2px solid #ccc;
+    border: 2px solid white;
     border-radius: 5px;
-    background-color: #f9f9f9;
-    width: 20%;
+    background-color: #00975b;
+    width: 10%;
     align-self: center;
+    position: fixed;
+    right: 10%;
 }
